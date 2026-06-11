@@ -24,6 +24,16 @@ export const BonusSection = (): JSX.Element => {
       description:
         "Give students an idea of how they can expect to grow throughout your course. Include specificity and precise results so students can benchmark exactly what they'll learn.",
     },
+    {
+      title: "Offer & Negotiation Prep: Land the role and maximize your AI PM compensation",
+      description:
+        "Learn how to evaluate AI PM offers, negotiate confidently, and benchmark your compensation against industry standards at top tech companies.",
+    },
+    {
+      title: "30-60-90 Day Plan: Hit the ground running in your new AI PM role",
+      description:
+        "Build a concrete plan to establish credibility, deliver early wins, and position yourself for long-term impact from day one as an AI Product Manager.",
+    },
   ];
 
   return (
